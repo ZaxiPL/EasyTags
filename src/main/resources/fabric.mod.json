@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "easytags",
+  "version": "${version}",
+  "name": "EasyTags",
+  "description": "Pokazuje set, itemy z paska i enchanty gracza, na którego patrzysz.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["pl.easytags.EasyTags"],
+    "client": ["pl.easytags.EasyTagsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
